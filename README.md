@@ -39,4 +39,4 @@ src/
   main.tsx
 ```
 
-Page routes are `/`, `/creative`, `/projects`, `/about`, and `/resume`.
+Page routes are `/`, `/creative`, `/projects`, and `/resume`.
